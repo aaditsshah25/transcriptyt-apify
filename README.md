@@ -70,3 +70,11 @@ Set a maximum cost per run in the run options and the Actor stops when it's reac
 **Can I use it from code or from n8n, Make or Zapier?** Yes, through the Apify API or Apify's integrations. If you need high volume or lower latency, the same engine is available as a REST API, Python SDK, n8n node and MCP server at [transcript-yt.com](https://transcript-yt.com).
 
 **Is it legal?** It only reads publicly available captions. You are responsible for how you use the content.
+
+## More YouTube scrapers from us
+
+- [YouTube Comments Scraper](https://apify.com/techiseasy/youtube-comments-scraper): $0.25 per 1,000 comments
+- [YouTube Channel & Playlist Videos Scraper](https://apify.com/techiseasy/youtube-channel-videos-scraper): $0.30 per 1,000 videos
+- [YouTube Search Scraper](https://apify.com/techiseasy/youtube-search-scraper): $0.30 per 1,000 results
+- [YouTube Video Details Scraper](https://apify.com/techiseasy/youtube-video-details-scraper): $0.50 per 1,000 videos
+- [YouTube Channel Scraper](https://apify.com/techiseasy/youtube-channel-scraper): $2 per 1,000 channels
