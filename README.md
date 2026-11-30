@@ -51,8 +51,8 @@ You pay per transcript delivered. Videos that fail (private, removed, no caption
 
 | Event | Price |
 | --- | --- |
-| Transcript | $0.005 ($5 per 1,000) |
-| AI transcription, per minute of video (only with "AI transcription" on, for videos without captions) | $0.005 |
+| Transcript | $0.0025 ($2.50 per 1,000) |
+| AI transcription, per minute of video (only with "AI transcription" on, for videos without captions) | $0.0011 ($1.10 per 1,000 minutes) |
 
 Set a maximum cost per run in the run options and the Actor stops when it's reached.
 
