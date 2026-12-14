@@ -1,7 +1,7 @@
 {
 	"actorSpecification": 1,
 	"name": "youtube-transcript",
-	"title": "YouTube Transcript Scraper: Bulk, Channels, AI (TranscriptYT)",
+	"title": "YouTube Transcript Scraper ($0.70 per 1,000), Bulk & Channels",
 	"description": "Get transcripts from YouTube videos, playlists, channels or search results. 150+ languages, translation, SRT/VTT/text/JSON output, and AI transcription for videos without captions. Pay per transcript.",
 	"version": "0.1",
 	"buildTag": "latest",
